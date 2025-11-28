@@ -1,3 +1,4 @@
+cat <<EOF > .gitignore
 # Miscellaneous
 *.class
 *.log
@@ -5,41 +6,46 @@
 *.swp
 .DS_Store
 .atom/
-.build/
 .buildlog/
 .history
 .svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
 
 # Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
 .dart_tool/
-.flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/
-/coverage/
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/App.framework
+/ios/Flutter/engine.xcconfig
+/ios/Flutter/Generated.xcframework
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/pod_runner.xcconfig
+/ios/Runner/Assets.xcassets/AppIcon.appiconset/
+/ios/Runner/GeneratedPluginRegistrant.*
 
-# Symbolication related
-app.*.symbols
+# Android related
+/android/key.properties
+/android/local.properties
+/android/.gradle/
+/android/app/src/main/assets/flutter_assets/
+/android/gradle/
+/android/gradlew
+/android/gradlew.bat
 
-# Obfuscation related
-app.*.map.json
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.ipr
+EOF
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+cmdline-tools.zip
+*.zip
+/usr/lib/android-sdk/
+/home/edsols/Android/Sdk/
+*.zip
+/usr/lib/android-sdk/
+/home/edsols/Android/Sdk/
